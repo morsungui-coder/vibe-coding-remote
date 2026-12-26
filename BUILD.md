@@ -1,16 +1,18 @@
-# 构建与测试 · Building RemoteMate Community
+# 构建与测试 · Building Vibe Remote
 
 ## Windows x64
+
+Vibe Remote builds as Vibe-Remote-0.1.0-preview.2-Windows-x64.zip and optionally .msi. The executable remains RemoteMate.Community.exe for compatibility. These local builds are outside the public source-only release.
 
 使用 Windows、PowerShell 7、.NET SDK 10.0.404（见 global.json）和带 lzma 的 Python 3 或 xz。制作 MSI 另需 Windows x64 CPython 3.12 和 py 启动器。安装包脚本使用该版本自带的 msilib。首次在线构建会从 NuGet 和上游发行页获取依赖，平台项目会校验固定的依赖摘要。已提交的速查图可以直接编译，日常构建不需要 Node.js。
 
 Run the following from the repository root with PowerShell 7. Use a fresh output directory on each run. The SDK version is pinned. The MSI step requires 64-bit CPython 3.12 on Windows. Newer Python versions may omit msilib.
 
 ~~~powershell
-pwsh -NoProfile -File .\scripts\package.ps1 -OutputDirectory .\dist\preview-1 -Msi
+pwsh -NoProfile -File .\scripts\package.ps1 -OutputDirectory .\dist\preview-2 -Msi
 ~~~
 
-只构建 ZIP 时去掉最后的 -Msi。只有已完成同一环境的还原时才用 -NoRestore。输出目录根部为候选包，work- 开头的目录含测试报告和临时文件，不应发布。脚本不安装软件或推送到远端。MSI 内部数字版本为 0.1.1，程序预览版标识为 0.1.0-preview.1。以后制作 MSI 时应递增数字版本，并在独立机器上检查升级。
+只构建 ZIP 时去掉最后的 -Msi。只有已完成同一环境的还原时才用 -NoRestore。输出目录根部为候选包，work- 开头的目录含测试报告和临时文件，不应发布。脚本不安装软件或推送到远端。MSI 内部数字版本为 0.1.2，程序预览版标识为 0.1.0-preview.2。以后制作 MSI 时应递增数字版本，并在独立机器上检查升级。
 
 The script runs the selected configuration, gesture, UI model and voice tests, publishes a self-contained x64 build and opens the Chinese and English layouts offscreen. The smoke checks exit before Bluetooth, tray startup and the single-instance handoff. They do not validate pairing, microphone routing or transcription. The optional MSI step checks cabinet file hashes, the shortcut and the absence of custom actions. Do not distribute temporary folders or raw TRX files.
 

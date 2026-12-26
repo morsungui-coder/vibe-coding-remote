@@ -9,7 +9,7 @@ internal static class AppLinks
 {
     private const string ChineseWebsiteUrl = "https://remote.zfdang.com";
     private const string EnglishWebsiteUrl = "https://remote.zfdang.com/index.en.html";
-    internal const string GitHubUrl = "https://github.com/morsungui-coder/RemoteMate-Community";
+    internal const string GitHubUrl = "https://github.com/morsungui-coder/vibe-coding-remote";
     internal const string FridaInternalsDocUrl =
         "https://github.com/zfdang/remote-buddy-windows/blob/main/docs/frida-internals.md";
 

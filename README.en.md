@@ -1,12 +1,18 @@
-# RemoteMate Community
+![Vibe Coding Tools · Vibe Remote](guide/cover.png)
 
-[简体中文](README.md) · Windows x64 · 0.1.0-preview.1 · GPL-3.0-only
+# Vibe Remote · Vibe Coding voice remote
 
-Use a Chromecast voice remote to move the pointer, navigate with arrow keys and hold a button to dictate. Your chosen speech application handles transcription.
+[简体中文](README.md) · [Source release](https://github.com/morsungui-coder/vibe-coding-remote/releases/tag/v0.1.0-preview.2) · [Build on Windows](BUILD.md) · GPL-3.0-only
+
+**Pick up the remote. Put down the keyboard.** Hold the voice button to dictate a prompt, move the pointer with the D-pad and press Back to send Enter. Vibe Remote pairs a Chromecast remote with Windows so you can control an AI coding session away from your desk. Your dictation app handles transcription.
+
+**Vibe Coding Tools** · [Vibe Ledger](https://github.com/morsungui-coder/vibe-coding-ledger/blob/main/README.en.md) — Track tokens, cache hits and estimated Codex costs.
 
 **Source preview only.** Follow the [Windows build instructions](BUILD.md) to generate local packages. GitHub’s Download ZIP contains source files. The MSI and ZIP below are local build outputs. Read the [distribution review](DISTRIBUTION.md) and [permission notes](PRIVACY.md) before use.
 
 ![Remote button guide for the G9N9N preset](guide/RemoteMateGuide.en.png)
+
+Previously RemoteMate Community. The executable remains `RemoteMate.Community.exe` to preserve compatibility.
 
 ## Getting started
 

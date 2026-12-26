@@ -529,8 +529,8 @@ public class NewRemoteProbeTests
 
         Assert.Equal("remote-buddy-probe-18D1_9451-20251205-092000.log", report.SuggestedFilename);
         Assert.Equal("[New Remote]: Google TV GY3LE (18D1:9451)", report.SuggestedIssueTitle);
-        Assert.StartsWith("https://github.com/morsungui-coder/RemoteMate-Community/issues/new?", report.GithubNewIssueUrl);
-        Assert.Equal("https://github.com/morsungui-coder/RemoteMate-Community/issues/new?template=bug_report.md", report.GithubNewIssueUrl);
+        Assert.StartsWith("https://github.com/morsungui-coder/vibe-coding-remote/issues/new?", report.GithubNewIssueUrl);
+        Assert.Equal("https://github.com/morsungui-coder/vibe-coding-remote/issues/new?template=bug_report.md", report.GithubNewIssueUrl);
 
         string logText = report.RenderLogText();
         Assert.Contains("probe_schema=2", logText);

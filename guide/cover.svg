@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-label="Vibe Coding Tools 01 · Vibe Remote">
+<defs>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#b9caef" opacity=".23"/></pattern>
+ <linearGradient id="bg" x2="1" y2=".24"><stop stop-color="#0d1525"/><stop offset=".64" stop-color="#141e34"/><stop offset="1" stop-color="#154d47"/></linearGradient>
+</defs>
+<rect width="1200" height="332" rx="24" fill="url(#bg)"/>
+<rect x="690" width="496" height="332" rx="24" fill="url(#dots)"/>
+<g fill="none" stroke="#79F1C5" opacity=".17"><circle cx="943" cy="167" r="138"/><circle cx="943" cy="167" r="176"/><circle cx="943" cy="167" r="214"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#F6FAFF">
+ <path d="M55 45l11 12-11 12m20 0h14" fill="none" stroke="#79F1C5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="109" y="64" font-weight="700" letter-spacing="3" font-size="18" fill="#79F1C5">VIBE CODING TOOLS</text>
+ <text x="361" y="64" font-family="Consolas" font-size="18" fill="#b6c5d9">/  01</text>
+ <text x="49" y="158" font-size="87" font-weight="700" letter-spacing="-3">Vibe Remote</text>
+ <text x="54" y="209" font-size="25" fill="#cfdaef">Push to talk. Point. Click.</text>
+<rect x="54" y="250" width="84" height="33" rx="9" fill="#79F1C5" fill-opacity=".085" stroke="#79F1C5" stroke-opacity=".3"/><text x="96.0" y="272" text-anchor="middle" font-weight="600" font-size="14" letter-spacing="1.4" fill="#79F1C5">VOICE</text>
+<rect x="150" y="250" width="104" height="33" rx="9" fill="#79F1C5" fill-opacity=".085" stroke="#79F1C5" stroke-opacity=".3"/><text x="202.0" y="272" text-anchor="middle" font-weight="600" font-size="14" letter-spacing="1.4" fill="#79F1C5">POINTER</text>
+<rect x="266" y="250" width="124" height="33" rx="9" fill="#79F1C5" fill-opacity=".085" stroke="#79F1C5" stroke-opacity=".3"/><text x="328.0" y="272" text-anchor="middle" font-weight="600" font-size="14" letter-spacing="1.4" fill="#79F1C5">SHORTCUTS</text>
+</g>
+<rect x="720" y="160.0" width="7" height="14" rx="3.5" fill="#79F1C5" opacity="0.50"/>
+<rect x="738" y="151.0" width="7" height="32" rx="3.5" fill="#79F1C5" opacity="0.59"/>
+<rect x="756" y="136.5" width="7" height="61" rx="3.5" fill="#79F1C5" opacity="0.72"/>
+<rect x="774" y="148.5" width="7" height="37" rx="3.5" fill="#79F1C5" opacity="0.61"/>
+<rect x="792" y="119.0" width="7" height="96" rx="3.5" fill="#79F1C5" opacity="0.88"/>
+<rect x="810" y="134.0" width="7" height="66" rx="3.5" fill="#79F1C5" opacity="0.74"/>
+<rect x="828" y="147.0" width="7" height="40" rx="3.5" fill="#79F1C5" opacity="0.62"/>
+<rect x="846" y="134.5" width="7" height="65" rx="3.5" fill="#79F1C5" opacity="0.74"/>
+<rect x="864" y="152.5" width="7" height="29" rx="3.5" fill="#79F1C5" opacity="0.57"/>
+<rect x="882" y="161.0" width="7" height="12" rx="3.5" fill="#79F1C5" opacity="0.50"/>
+<rect x="900" y="155.5" width="7" height="23" rx="3.5" fill="#79F1C5" opacity="0.55"/>
+<rect x="918" y="146.0" width="7" height="42" rx="3.5" fill="#79F1C5" opacity="0.63"/>
+<rect x="936" y="126.0" width="7" height="82" rx="3.5" fill="#79F1C5" opacity="0.82"/>
+<rect x="954" y="141.0" width="7" height="52" rx="3.5" fill="#79F1C5" opacity="0.68"/>
+<rect x="972" y="131.0" width="7" height="72" rx="3.5" fill="#79F1C5" opacity="0.77"/>
+<rect x="990" y="115.0" width="7" height="104" rx="3.5" fill="#79F1C5" opacity="0.92"/>
+<rect x="1008" y="142.5" width="7" height="49" rx="3.5" fill="#79F1C5" opacity="0.67"/>
+<rect x="1026" y="133.5" width="7" height="67" rx="3.5" fill="#79F1C5" opacity="0.75"/>
+<rect x="1044" y="151.0" width="7" height="32" rx="3.5" fill="#79F1C5" opacity="0.59"/>
+<rect x="1062" y="159.0" width="7" height="16" rx="3.5" fill="#79F1C5" opacity="0.51"/>
+<rect x="1080" y="148.5" width="7" height="37" rx="3.5" fill="#79F1C5" opacity="0.61"/>
+<rect x="1098" y="160.0" width="7" height="14" rx="3.5" fill="#79F1C5" opacity="0.50"/>
+<rect x="1116" y="154.0" width="7" height="26" rx="3.5" fill="#79F1C5" opacity="0.56"/>
+<rect x="1134" y="161.5" width="7" height="11" rx="3.5" fill="#79F1C5" opacity="0.49"/>
+<rect x="1152" y="164.0" width="7" height="6" rx="3.5" fill="#79F1C5" opacity="0.47"/>
+<g transform="rotate(19 941 166)">
+<rect x="901" y="33" width="99" height="280" rx="50" fill="#040a15" opacity=".46"/>
+<rect x="890" y="25" width="99" height="278" rx="50" fill="#e0f4fa" stroke="#fff" stroke-width="3"/>
+<circle cx="939.5" cy="78" r="39" fill="#182b3a"/><circle cx="939.5" cy="78" r="20" fill="#79f1c5"/>
+<path d="M935 50l5-4 5 4m-10 56l5 4 5-4m-33-33l-4 5 4 5m55-10l4 5-4 5" fill="none" stroke="#e5fcff" stroke-width="2" stroke-linecap="round"/>
+<g fill="#294155"><circle cx="918" cy="146" r="16"/><circle cx="961" cy="146" r="17"/><circle cx="918" cy="187" r="16"/><circle cx="961" cy="187" r="16"/><rect x="904" y="216" width="70" height="22" rx="11"/></g>
+<g fill="none" stroke="#e8f8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M925 146h-14l6-6m-6 6l6 6m-6 34l7-6 7 6v7h-14zm44-2h12m-12 6h12"/><path d="M954 146a7 7 0 0 0 14 0m-7 8v3" stroke="#79f1c5"/></g>
+<rect x="958" y="136" width="6" height="13" rx="3" fill="#79f1c5"/><circle cx="939" cy="267" r="4" fill="#547284"/></g></svg>

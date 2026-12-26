@@ -331,7 +331,7 @@ internal sealed class TrayMessageHost : IDisposable
         }
         var visibleIcon = recording ? _recordingTrayIcon ?? _trayIcon : _trayIcon;
         _trayData.hIcon = visibleIcon.Handle;
-        _trayData.szTip = recording ? AppLocalization.Get("Community_Recording") : "RemoteMate Community";
+        _trayData.szTip = recording ? AppLocalization.Get("Community_Recording") : "Vibe Remote";
     }
 
     private void OnLanguageChanged()

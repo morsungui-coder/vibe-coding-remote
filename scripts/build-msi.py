@@ -6,9 +6,9 @@ import os, sys, uuid, hashlib, tempfile, subprocess
 from msilib import (AMD64, CAB, init_database, schema, sequence, add_data,
                     OpenDatabase, MSIDBOPEN_READONLY, gen_uuid, FCICreate, add_stream)
 
-NAME = "RemoteMate Community"
+NAME = "Vibe Remote"
 EXE = "RemoteMate.Community.exe"
-VERSION = "0.1.1"  # Windows Installer numeric version for 0.1.0-preview.1
+VERSION = "0.1.2"  # Windows Installer numeric version for 0.1.0-preview.2
 FAMILY = uuid.UUID("6f06837d-92ce-4ed5-a06b-395e774dbfa5")
 
 def guid(key):
@@ -66,7 +66,7 @@ def build(root, target):
         add_data(db,"File",[(fileid,comp,short+"|"+p.name,p.stat().st_size,ver,None,512,seq)])
         if p.name==EXE:
             add_data(db,"Shortcut",[("AppShortcut","ProgramMenuFolder","RMCOMM|"+NAME,comp,"[#"+fileid+"]",None,
-                    "RemoteMate Community",None,None,None,1,"INSTALLDIR")])
+                    "Vibe Remote",None,None,None,1,"INSTALLDIR")])
     # Verify all cabinet entries before embedding. This never installs the application.
     with tempfile.TemporaryDirectory() as td:
         t=Path(td)

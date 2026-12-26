@@ -173,7 +173,7 @@ public class LocalizationTests
 
             Assert.Equal(AppLocalization.EnglishCode, config.Current.Language);
             Assert.Equal(AppLocalization.EnglishCode, onboarding.AppLanguage);
-            Assert.Equal("Setup Wizard - RemoteMate Community", onboarding.WindowTitle);
+            Assert.Equal("Setup Wizard - Vibe Remote", onboarding.WindowTitle);
             Assert.Equal("Next", onboarding.NextButtonText);
             Assert.Contains(general.VoiceAutoStopChoices, c => c.Label == "5 min");
 

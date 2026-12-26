@@ -6,8 +6,8 @@ $ErrorActionPreference='Stop'
 $repo=Split-Path $PSScriptRoot
 if(!$OutputDirectory){$OutputDirectory=Join-Path $repo 'dist'}
 $OutputDirectory=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
-$version='0.1.0-preview.1'
-$name="RemoteMate-Community-$version-win-x64"
+$version='0.1.0-preview.2'
+$name="Vibe-Remote-$version-Windows-x64"
 $build=Join-Path $OutputDirectory ('work-'+[guid]::NewGuid().ToString('N'))
 $publish=Join-Path $build 'publish'
 $pkg=Join-Path $build $name
@@ -40,10 +40,10 @@ try {
     foreach($leaf in 'LICENSE','THIRD_PARTY_NOTICES.md','NOTICE.md','README.md','README.en.md','PRIVACY.md','BUILD.md','DISTRIBUTION.md','RELEASE_CHECKLIST.md'){
         Copy-Item -LiteralPath $leaf -Destination $pkg
     }
-    foreach($leaf in 'RemoteMateGuide.png','RemoteMateGuide.en.png'){
+    foreach($leaf in 'RemoteMateGuide.png','RemoteMateGuide.en.png','cover.png'){
         $dir=Join-Path $pkg 'guide'
         New-Item -ItemType Directory -Force -Path $dir|Out-Null
-        Copy-Item -LiteralPath "src\RemoteBuddy.App\Resources\$leaf" -Destination $dir
+        Copy-Item -LiteralPath "guide\$leaf" -Destination $dir
     }
     foreach($arg in '--release-smoke-test-zh','--release-smoke-test-en'){
         $p=Start-Process -FilePath $exe -ArgumentList $arg -WindowStyle Hidden -WorkingDirectory $pkg -PassThru

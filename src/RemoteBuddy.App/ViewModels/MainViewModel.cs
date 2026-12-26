@@ -172,7 +172,7 @@ public partial class MainViewModel : ObservableObject, IDisposable
     private static string GetPhraseRoutingSource(ulong address) => $"hid:{address:X12}";
 
     [ObservableProperty]
-    private string _currentTitle = "RemoteMate Community";
+    private string _currentTitle = "Vibe Remote";
 
     [ObservableProperty]
     private string _activePageName = "General";

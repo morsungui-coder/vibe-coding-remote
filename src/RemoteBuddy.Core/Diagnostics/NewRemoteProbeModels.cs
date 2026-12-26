@@ -852,7 +852,7 @@ public sealed record NewRemoteProbeReport
     }
 
     // Open only a blank report template. Never put device data or free-form notes in a URL.
-    public string GithubNewIssueUrl => "https://github.com/morsungui-coder/RemoteMate-Community/issues/new?template=bug_report.md";
+    public string GithubNewIssueUrl => "https://github.com/morsungui-coder/vibe-coding-remote/issues/new?template=bug_report.md";
 
     public string RenderLogText()
     {

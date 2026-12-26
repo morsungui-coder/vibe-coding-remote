@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-RemoteMate Community is a GPL-3.0-only fork of Remote Buddy for Windows. The notices below originate from the upstream distribution. The matching application source must accompany this preview when distributed. See NOTICE.md for modifications and scripts/windows-source-dependencies.json for the upstream SDK and driver source revisions. The upstream project is available at:
+Vibe Remote is a GPL-3.0-only fork of Remote Buddy for Windows. The notices below originate from the upstream distribution. The matching application source must accompany this preview when distributed. See NOTICE.md for modifications and scripts/windows-source-dependencies.json for the upstream SDK and driver source revisions. The upstream project is available at:
 <https://github.com/zfdang/remote-buddy-windows>
 
 ---
@@ -86,14 +86,14 @@ SOFTWARE.
 
 VB-CABLE Virtual Audio Device is developed and copyrighted by Vincent Burel / VB-Audio Software (<https://vb-audio.com/Cable/>).
 
-VB-CABLE is not included. Only when a user requests installation, RemoteMate Community retrieves Pack 46 from the official VB-Audio download host, checks the SHA-256 digest and opens the vendor installer. No third-party mirror is used. VB-CABLE is available under [VB-Audio's own license terms](https://vb-audio.com/Services/licensing.htm).
+VB-CABLE is not included. Only when a user requests installation, Vibe Remote retrieves Pack 46 from the official VB-Audio download host, checks the SHA-256 digest and opens the vendor installer. No third-party mirror is used. VB-CABLE is available under [VB-Audio's own license terms](https://vb-audio.com/Services/licensing.htm).
 
 ## HIDMaestro, usbip-win2 and DsHidMini
 
 - **HIDMaestro 2.3.0 (MIT):** [matching source archive](https://github.com/hifihedgehog/HIDMaestro/archive/refs/tags/v2.3.0.tar.gz) and [binary release](https://github.com/hifihedgehog/HIDMaestro/releases/tag/v2.3.0).
 - **usbip-win2 0.9.8.1 (BSD-2-Clause):** [matching driver source](https://github.com/vadimgrn/usbip-win2/archive/refs/tags/v.0.9.8.1.tar.gz) and [signed driver release](https://github.com/vadimgrn/usbip-win2/releases/tag/v.0.9.8.1). The SDK also identifies the exact ARM64 build in its accompanying notes.
 - [DsHidMini](https://github.com/nefarius/DsHidMini) (BSD-3-Clause) is credited in HIDMaestro’s notices for its DualShock profile. Retain the notice, disclaimer and non-endorsement condition.
-- The local package includes the SDK's unmodified license and third-party notices in the `licenses` directory. RemoteMate Community explicitly selects the USB/IP backend for the Doubao and Chatterfly voice-shortcut virtual keyboard.
+- The local package includes the SDK's unmodified license and third-party notices in the `licenses` directory. Vibe Remote explicitly selects the USB/IP backend for the Doubao and Chatterfly voice-shortcut virtual keyboard.
 
 ---
 

@@ -78,7 +78,7 @@ for(const [id,c1,c2,c3,xy] of [
 }
 add('<filter id="soft" x="-50%" y="-50%" width="210%" height="210%"><feGaussianBlur stdDeviation="18"/></filter><filter id="small" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur stdDeviation="3.8"/></filter></defs>');
 rect(0,0,1920,1200,0,'#F4F7FA');rect(0,0,560,1200,0,'url(#bg)');
-rect(130,53,52,52,16,mint);icon('logo',157,79,35,'#0E3143');latin(198,76,'RemoteMate',40,white,700,'start');
+rect(130,53,52,52,16,mint);icon('logo',157,79,35,'#0E3143');latin(198,76,'Vibe Remote',40,white,700,'start');
 rect(149,165,280,906,140,'#031726','opacity=".63" filter="url(#soft)"');
 rect(415,308,13,68,6,'url(#col)');rect(415,380,13,68,6,'url(#col)');
 rect(139,152,282,905,141,'url(#shell)');

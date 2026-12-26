@@ -7,9 +7,9 @@
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Authors>Remote Buddy Contributors</Authors>
-    <Product>RemoteMate Community</Product>
-    <Version>0.1.0-preview.1</Version>
-    <InformationalVersion>0.1.0-preview.1</InformationalVersion>
+    <Product>Vibe Remote</Product>
+    <Version>0.1.0-preview.2</Version>
+    <InformationalVersion>0.1.0-preview.2</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <DebugType>none</DebugType>
     <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>

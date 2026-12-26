@@ -1,12 +1,18 @@
-# RemoteMate Community
+![Vibe Coding Tools · Vibe Remote](guide/cover.png)
 
-[English](README.en.md) · Windows x64 · 0.1.0-preview.1 · GPL-3.0-only
+# Vibe Remote · Vibe Coding 语音遥控器
 
-用 Chromecast 语音遥控器移动鼠标、按住说话和控制常用快捷键。适合在离桌、演示或使用大屏时操作电脑。听写由你选择的输入工具完成。
+[English](README.en.md) · [下载源码](https://github.com/morsungui-coder/vibe-coding-remote/releases/tag/v0.1.0-preview.2) · [在 Windows 上构建](BUILD.md) · GPL-3.0-only
+
+**拿起遥控器，放下键盘。** 用 Chromecast 语音遥控器控制 Windows 上的 AI 编程工具。按住语音键口述需求，松开后检查文字，用方向键移动鼠标，按返回键发送 Enter。语音转写由你选择的听写软件完成。
+
+**Vibe Coding Tools** · [Vibe Ledger](https://github.com/morsungui-coder/vibe-coding-ledger) — 查看 Codex 用量、缓存命中率和 API 等值费用。
 
 **当前仅发布源码。** 请按[构建说明](BUILD.md)在 Windows 上生成本地安装包。GitHub 的 Download ZIP 是源代码，不能直接运行。下文的 MSI 和 ZIP 指本地构建产物。请先阅读[分发复核](DISTRIBUTION.md)与[权限说明](PRIVACY.md)。
 
 ![Chromecast 遥控器键位与双模式速查](guide/RemoteMateGuide.png)
+
+原名 RemoteMate Community。为兼容原有配置，程序文件名仍为 `RemoteMate.Community.exe`。
 
 ## 先确认设备
 
@@ -16,7 +22,7 @@
 
 ## 安装与第一次使用
 
-1. 选择 MSI 或 ZIP 其中一种。MSI 安装到 Program Files，在开始菜单创建 **RemoteMate Community**。ZIP 请完整解压到单独目录，保留配套 DLL 和许可证。预览包未签名，请先核对发布者与校验值。安装程序不注册开机任务、不安装驱动，也不自动启动应用。
+1. 选择 MSI 或 ZIP 其中一种。MSI 安装到 Program Files，在开始菜单创建 **Vibe Remote**。ZIP 请完整解压到单独目录，保留配套 DLL 和许可证。预览包未签名，请先核对发布者与校验值。安装程序不注册开机任务、不安装驱动，也不自动启动应用。
 2. 在 Windows 蓝牙设置中添加设备，同时按住遥控器的返回和主页键，等灯闪烁后选择 Chromecast Remote。已配对的设备可以直接使用。
 3. 打开 **RemoteMate.Community.exe**。首次运行向导会引导你选择设备、输入工具和快捷键。仅想用鼠标时可以先跳过语音配置，在主界面添加设备。
 4. 用方向键移动指针，按 OK 左击，短按主页右击，长按主页发送 Esc。短按输入源键切换鼠标与键盘模式，双击显示速查图，再按一次关闭。单击等待约 300 毫秒判断双击。每次启动默认鼠标模式。

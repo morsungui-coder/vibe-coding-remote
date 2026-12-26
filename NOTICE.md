@@ -1,4 +1,6 @@
-# RemoteMate Community · 0.1.0-preview.1
+# Vibe Remote · 0.1.0-preview.2
+
+Vibe Remote is the Vibe Coding Tools edition of RemoteMate Community. The 2026-12-27 update changes branding, links, guides and package names. Existing configuration paths, executable identity and startup settings are preserved.
 
 Modified 2026-12-26 through 2026-12-27. Licensed under GNU GPL version 3 only (SPDX GPL-3.0-only). This independent Windows fork is distributed without warranty.
 

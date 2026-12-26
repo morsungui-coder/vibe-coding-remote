@@ -96,7 +96,7 @@ public partial class App : Application
             AppLocalization.SetLanguage(ConfigService.ReadLanguageSetting());
             if (!SingleInstanceIpc.TrySignalShowWindowEvent(ShowWindowEventName) &&
                 !e.Args.Contains("--minimized", StringComparer.OrdinalIgnoreCase))
-                MessageBox.Show(AppLocalization.Get("Community_Busy"), "RemoteMate Community",
+                MessageBox.Show(AppLocalization.Get("Community_Busy"), "Vibe Remote",
                     MessageBoxButton.OK, MessageBoxImage.Information);
             Shutdown(0);
             return;
