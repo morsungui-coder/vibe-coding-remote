@@ -1,0 +1,59 @@
+## .NET and Visual Studio
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+dist/
+publish/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.dbmdl
+*.jfm
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# workbuddy
+.workbuddy/
+
+# OS generated
+.DS_Store
+Thumbs.db
+*.dmp
+
+# Community release hygiene
+artifacts/
+work/
+backup/
+node_modules/
+__pycache__/
+TestResults/
+*.trx
+*.log
+*.bak
+*.tmp
+*.pfx
+*.pem
+*.key
+*.cer
+*.lnk
+*.zip
+*.exe
+*.dll
+*.msi
+*.pdb
+*.tar.gz
+.env*
+config.json
+desktop.json
+common-phrases.json
+pointer.json
+guide/guide*.png
+guide/guide*.svg
+guide/preview*.png

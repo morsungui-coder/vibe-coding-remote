@@ -1,0 +1,88 @@
+<Window x:Class="RemoteBuddy.App.Views.CommonPhraseOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:resources="clr-namespace:RemoteBuddy.App.Resources"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Focusable="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        WindowStartupLocation="CenterScreen">
+    <Border Width="316" CornerRadius="20" Background="{DynamicResource Palette_EE1B1D22}" BorderBrush="{DynamicResource Palette_38FFFFFF}" BorderThickness="1" Padding="12">
+        <StackPanel>
+            <!-- Top Hint + Close -->
+            <Grid Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="26"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="26"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="1" Text="{resources:Loc Overlay_Hint}"
+                           FontSize="12.5" Foreground="{DynamicResource Palette_E6FFFFFF}"
+                           TextAlignment="Center" HorizontalAlignment="Center" TextWrapping="Wrap"
+                           Margin="4,0" LineHeight="18"/>
+                <Button Grid.Column="2" Content="✕" Width="26" Height="26" Padding="0" HorizontalAlignment="Right" VerticalAlignment="Top"
+                        Background="Transparent" BorderBrush="Transparent" Foreground="{DynamicResource Palette_B3FFFFFF}"
+                        Click="OnCloseClick"/>
+            </Grid>
+
+            <!-- Circular D-Pad (aligned with macOS CommonPhrasePad) -->
+            <Border x:Name="DpadBorder" Width="244" Height="244" CornerRadius="122" Background="{DynamicResource Palette_FF24272D}" BorderBrush="{DynamicResource Palette_38FFFFFF}" BorderThickness="1" HorizontalAlignment="Center">
+                <Grid>
+                    <Button x:Name="BtnUp" HorizontalAlignment="Center" VerticalAlignment="Top" Width="108" Height="58" Margin="0,6,0,0"
+                            Background="Transparent" BorderBrush="Transparent" Foreground="{DynamicResource Palette_FFFFFF}" Click="OnButtonClick">
+                        <StackPanel HorizontalAlignment="Center">
+                            <ContentPresenter x:Name="IconUp" HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="LabelUp" Text="{resources:Loc CommonPhrases_Unassigned}" FontSize="12" TextTrimming="CharacterEllipsis" MaxWidth="100" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnDown" HorizontalAlignment="Center" VerticalAlignment="Bottom" Width="108" Height="58" Margin="0,0,0,6"
+                            Background="Transparent" BorderBrush="Transparent" Foreground="{DynamicResource Palette_FFFFFF}" Click="OnButtonClick">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock x:Name="LabelDown" Text="{resources:Loc CommonPhrases_Unassigned}" FontSize="12.5" TextTrimming="CharacterEllipsis" MaxWidth="106" HorizontalAlignment="Center"/>
+                            <ContentPresenter x:Name="IconDown" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnLeft" HorizontalAlignment="Left" VerticalAlignment="Center" Width="64" Height="80" Margin="6,0,0,0"
+                            Background="Transparent" BorderBrush="Transparent" Foreground="{DynamicResource Palette_FFFFFF}" Click="OnButtonClick">
+                        <StackPanel HorizontalAlignment="Center">
+                            <ContentPresenter x:Name="IconLeft" HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="LabelLeft" Text="{resources:Loc CommonPhrases_Unassigned}" FontSize="11" TextWrapping="Wrap" TextAlignment="Center" MaxWidth="56"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnRight" HorizontalAlignment="Right" VerticalAlignment="Center" Width="64" Height="80" Margin="0,0,6,0"
+                            Background="Transparent" BorderBrush="Transparent" Foreground="{DynamicResource Palette_FFFFFF}" Click="OnButtonClick">
+                        <StackPanel HorizontalAlignment="Center">
+                            <ContentPresenter x:Name="IconRight" HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="LabelRight" Text="{resources:Loc CommonPhrases_Unassigned}" FontSize="11" TextWrapping="Wrap" TextAlignment="Center" MaxWidth="56"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnOk" HorizontalAlignment="Center" VerticalAlignment="Center" Width="88" Height="88" Click="OnButtonClick">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border CornerRadius="44" Background="{DynamicResource Palette_FF2E323B}" BorderBrush="{DynamicResource Palette_38FFFFFF}" BorderThickness="1">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                        <StackPanel HorizontalAlignment="Center">
+                            <ContentPresenter x:Name="IconOk" HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="LabelOk" Text="{resources:Loc CommonPhrases_Unassigned}" FontSize="11" Foreground="{DynamicResource Palette_D9FFFFFF}" TextTrimming="CharacterEllipsis" MaxWidth="76" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+                </Grid>
+            </Border>
+
+            <!-- Extra Model Buttons -->
+            <StackPanel x:Name="ExtraRowsPanel" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Border>
+</Window>
